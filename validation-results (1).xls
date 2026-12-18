@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,Valid dataset accepted,Dataset accepted,PASS
+T02,Empty input,Empty dataset detected,Empty dataset detected,PASS
+T03,Invalid churn value,Invalid value rejected,Invalid value detected,PASS
